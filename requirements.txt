@@ -1,0 +1,6 @@
+keyboard
+pynput
+pywin32
+deep-translator
+pyperclip
+mouse
